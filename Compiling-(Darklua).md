@@ -17,3 +17,5 @@ Take attention, that in both situations you need to have `sourcemap.json` in you
 ## Known issues and how to fix them
 ### 1. String path doesn't converts to normal one
 This is because Darklua don't know relationship between your string and roblox instance. In order to fix this, try to run again `lunar sourcemap`
+### 2. String require causes a red line warning (error) in src
+This is related to Luau LSP. Maybe you don't have this extension. Read more about this in Extensions page
