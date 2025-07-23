@@ -1,0 +1,11 @@
+You need to install these plugins in Roblox:
+- Rojo
+
+You need to install these extensions in VScode:
+- [Luau LSP](https://marketplace.visualstudio.com/items?itemName=JohnnyMorganz.luau-lsp)
+- [Roblox UI](https://marketplace.visualstudio.com/items?itemName=filiptibell.roblox-ui) (Optional)
+- [Rojo](https://marketplace.visualstudio.com/items?itemName=evaera.vscode-rojo) (Optional)
+
+You need to install this software:
+- [Aftman](https://github.com/LPGhatguy/aftman)
+- [Pesde](https://docs.pesde.dev/installation/) (Optional afaik, this is needed only if you're going to add new packages)
