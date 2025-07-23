@@ -1,6 +1,6 @@
 Maybe I forgot something, I will help if there will be any errors/problems
 
-## 1. Install everything required
+## 1. Install extensions, software, plugins
 You need to install these plugins in Roblox:
 - Rojo
 
