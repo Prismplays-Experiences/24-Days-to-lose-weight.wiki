@@ -13,3 +13,6 @@ In order to prevent red lines (errors) from appearing when editing your code in 
 
 # Rojo (Optional)
 - [Rojo](https://github.com/rojo-rbx/rojo) — extension which adds cool built-in VScode commands (which are can be opened via `Ctrl + Shift + P`) for Rojo
+
+# Live Share (Optional)
+- [Live Share](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) — extensions which makes possible to edit code together
