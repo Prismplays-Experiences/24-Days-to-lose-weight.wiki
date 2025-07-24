@@ -6,6 +6,8 @@ You need to install these plugins in Roblox:
 
 You need to install these extensions in VScode:
 - [Luau LSP](https://marketplace.visualstudio.com/items?itemName=JohnnyMorganz.luau-lsp)
+- [StyLua](https://marketplace.visualstudio.com/items?itemName=JohnnyMorganz.stylua)
+- [Selene](https://marketplace.visualstudio.com/items?itemName=Kampfkarren.selene-vscode)
 - [Roblox UI](https://marketplace.visualstudio.com/items?itemName=filiptibell.roblox-ui) (Optional)
 - [Rojo](https://marketplace.visualstudio.com/items?itemName=evaera.vscode-rojo) (Optional)
 - [Live Share](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) (Optional)
