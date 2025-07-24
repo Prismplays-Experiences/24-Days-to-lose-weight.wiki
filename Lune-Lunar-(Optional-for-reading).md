@@ -9,7 +9,7 @@
 5. And so on
 
 ## Difference between Lunar and Lune
-Lune — code
-Lunar — runs Lune code
+- Lune — code
+- Lunar — runs Lune code
 
 However Lune adds commands to run commands, but Lunar is just better
