@@ -12,7 +12,7 @@ In this template, there is a specific command for this called `lunar compile -o`
 
 However there is also Darklua's compile command, about which you can read [here](https://darklua.com/docs/getting-started/) 
 
-Take attention, that in both situations you need to have `sourcemap.json` in your repo (hid in `.vscode/settings.json`). Sourcemap is the file which describes to some tooling which shapes relationships between roblox instances and file structure in your repo. In order to generate it, you can use `lunar sourcemap` or `rojo sourcemap <PATH_TO_ROJO_PROJECT_FILE> -o sourcemap.json`
+Take attention, that in both situations you need to have `sourcemap.json` in your repo (hid in `.vscode/settings.json`). Sourcemap is the file which shapes relationships between roblox instances and file structure in your repo. In order to generate it, you can use `lunar sourcemap` or `rojo sourcemap <PATH_TO_ROJO_PROJECT_FILE> -o sourcemap.json`
 
 ## Known issues and how to fix them
 ### 1. String path doesn't converts to normal one
