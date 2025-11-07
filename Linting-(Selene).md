@@ -1,3 +1,6 @@
+## Linting Tools
+- We use Selene to lint code
+
 ## What is Selene?
 [Selene](https://github.com/Kampfkarren/selene) — Static analysis tool (linter) specifically designed for Lua and Luau code. It analyzes your code without running it to detect potential issues, enforce coding standards, and catch common programming mistakes
 
