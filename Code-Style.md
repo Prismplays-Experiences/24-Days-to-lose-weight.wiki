@@ -1,4 +1,4 @@
-## Styling Workflow
+## Styling Tools
 - We use StyLua in order to fix problems with style
 
 ## StyLua explanation
