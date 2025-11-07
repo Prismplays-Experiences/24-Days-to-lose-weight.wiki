@@ -1,4 +1,4 @@
-#### lunar launch
+### lunar launch
 
 Functionality
 
@@ -8,11 +8,15 @@ Brief comment
 
 - This is alternative to manually opening file
 
-#### lunar go
+### lunar go
+
 Functionality
+
 - Launches Roblox Studio in active place file
 - Compiles code
 - Enables live watching for code changes
 - Starts Rojo server
+
 Brief comment
+
 - This is just quick start for scripting, this is command you can use 99% of times
