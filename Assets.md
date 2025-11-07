@@ -1,4 +1,4 @@
-## Assets Using Workflow
+## Assets Workflow
 - We prefer using Asphalt for deploying into Roblox from files in repository
 
 ## What is Asphalt?
