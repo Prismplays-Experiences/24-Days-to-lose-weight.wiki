@@ -1,13 +1,13 @@
-## Packages Tools
+## 🔨 Packages Tools
 - We use Pesde to install packages
 
-## Pesde Explanation
+## 🧠 Pesde Explanation
 [Pesde](https://github.com/pesde-pkg/pesde) — Tool which can install packages (Knit/Signal/ProfileService and etc) for Roblox/Lune/Luau
 
-## Packages Download Source
+## 💧 Packages Download Source
 You can download packages from [Wally site](https://wally.run/) and [Pesde site](https://pesde.dev/). However I recommend download only from wally site, because in pesde site there is almost no normal packages. I download only Lune packages from Pesde site, this is because Wally don't support Lune packages
 
-## Packages Downloading
+## 🔽 Packages Downloading
 In order to download, you need just to run `lunar add` command:
 
 Examples:
@@ -21,7 +21,7 @@ lunar add wrello/animations -p
 lunar add wrello/animations --pesde
 ```
 
-## Difference between Wally and Pesde
+## 👁 Difference between Wally and Pesde
 ### Pesde pros:
 1. Built-in types generator for packages. This means that all downloaded packages will have types
 2. Can download Lune/Luau packages
@@ -29,6 +29,6 @@ lunar add wrello/animations --pesde
 ### Pesde cons:
 1. Harder installation
 
-## How to install Pesde?
+## 📖 Installing Pesde Guider
 You can find guide [here](https://docs.pesde.dev/installation/)
 
