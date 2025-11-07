@@ -1,10 +1,13 @@
-## What is this?
+## Packages Tools
+- We use Pesde to install packages
+
+## Pesde Explanation
 [Pesde](https://github.com/pesde-pkg/pesde) — Tool which can install packages (Knit/Signal/ProfileService and etc) for Roblox/Lune/Luau
 
-## Where to find packages?
+## Packages Download Source
 You can download packages from [Wally site](https://wally.run/) and [Pesde site](https://pesde.dev/). However I recommend download only from wally site, because in pesde site there is almost no normal packages. I download only Lune packages from Pesde site, this is because Wally don't support Lune packages
 
-## How to download packages?
+## Packages Downloading
 In order to download, you need just to run `lunar add` command:
 
 Examples:
