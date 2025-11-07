@@ -1,9 +1,9 @@
 ## What are Tags?
 
 ### Quick Answer
-**Tag** = group
-`dev` = development group
-`prod` = production group
+- **Tag** = group
+- `dev` = development group
+- `prod` = production group
 
 ### More In-Depth Answer
 
