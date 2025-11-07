@@ -1,13 +1,16 @@
-## What is this?
+## Compiling Workflow
+- We're using Darklua to compile code
+
+## Explanation of Darklua
 - [Darklua](https://darklua.com/) — tool, which is used for compiling code in order to simplify it, make it run a bit faster and, the most important, transform string requires to path requires. This tool compiles code by rules that was given in `.darklua.json` file
 - [Transforming string to path requires](https://darklua.com/docs/rules/convert_require/) — this is when, for example, `require("@Packages/Knit")` transforms into `require(game.ReplicatedStorage.Packages.Knit)`
 
-## How I can add my rules/require paths?
+## Add new rules/require aliases
 You can see example in `.darklua.json` file
 
 Take attention, this file can be hid in `.vscode/settings.json`. If so, you can enable showing it in this file
 
-## How to compile code?
+## Compile Commands
 
 ### 1️⃣ Compile Once
 Compiles code once
