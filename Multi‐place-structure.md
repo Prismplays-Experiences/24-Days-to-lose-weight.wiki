@@ -10,5 +10,5 @@
 
 ## Place Argument
 - Some commands use active place saved variable, but you can specify which place you want to use in this specific command run
-- `... --place <Lobby | MainGame | ALL-PLACES>` arguments will specify which place(s) you want to use
+- `lunar <COMMAND> --place <Lobby | MainGame | ALL-PLACES>` arguments will specify which place(s) you want to use
 - For example, `lunar save --place ALL-PLACES` will save instances from all places. This is just like shorthand for `lunar save --place MainGame` and `lunar save --place Lobby`
