@@ -1,5 +1,6 @@
 ## 🧠 Explanation
-[Lune](https://github.com/lune-org/lune) is a standalone Luau runtime that executes scripts outside of Roblox Studio. [Lunar](https://github.com/Corecii/Lunar) is a CLI tool that manages and runs Lune scripts with descriptions and argument parsing. Together, they provide a complete automation system for Roblox development workflows
+- [Lune](https://github.com/lune-org/lune) is a standalone Luau runtime that executes scripts outside of Roblox Studio
+- [Lunar](https://github.com/Corecii/Lunar) is a CLI tool that manages and runs Lune scripts with descriptions and argument parsing. Together, they provide a complete automation system for Roblox development workflows
 
 ## 💪 Functionality of Lune
 1. Read/write files
