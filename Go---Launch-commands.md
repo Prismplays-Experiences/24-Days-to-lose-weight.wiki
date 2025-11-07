@@ -1,7 +1,11 @@
 #### lunar launch
+
 Functionality
+
 - Launches Roblox Studio in active place file
+
 Brief comment
+
 - This is alternative to manually opening file
 
 #### lunar go
