@@ -1,4 +1,4 @@
-## Short Explanation
+## 🧠 Short Explanation
 This is system which I added to make possible to work with multi-place experience. This makes possible to set active place (Lobby or MainGame). This is used by some commands like `lunar save`
 
 ## Get Active Place
