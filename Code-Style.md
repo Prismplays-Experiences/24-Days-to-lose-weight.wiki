@@ -1,4 +1,4 @@
-## What is StyLua?
+## StyLua explanation
 [StyLua](https://github.com/JohnnyMorganz/StyLua) — code formatter for Lua and Luau that automatically formats your code to follow consistent style guidelines
 
 ## Why is StyLua Useful for Roblox Development?
