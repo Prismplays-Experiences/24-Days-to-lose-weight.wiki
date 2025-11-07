@@ -1,5 +1,6 @@
 ## 🧠 Short Explanation
-This is system which I added to make possible to work with multi-place experience. This makes possible to set active place (Lobby or MainGame). This is used by some commands like `lunar save`
+- **Active Place** — string variable, which is just place name (MainGame | Lobby) and saved by PrismTemplate
+- Some commands use this variable, like `lunar load`
 
 ## Get Active Place
 `lunar place -g` OR `lunar place --get`
