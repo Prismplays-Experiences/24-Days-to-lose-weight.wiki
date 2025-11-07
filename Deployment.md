@@ -1,11 +1,11 @@
 ## Deployment Workflow
 - We're using Mantle to deploy games
 
-## Mantle Explanation
+## 🧠 Mantle Explanation
 
 [Mantle](https://github.com/blake-mealey/mantle) — deployment and infrastructure management tool for Roblox experiences. It handles publishing places, managing game configurations, syncing developer products/gamepasses. And this for multiple groups
 
-## Mantle Functionality
+## 🥊 Mantle Functionality
 
 ### 🚀 **Experience Deployment**
 - Publishes Roblox place files (`.rbxlx`) to the cloud
@@ -18,7 +18,7 @@
 ### 🔧 **Configuration Management**
 - Manages experience settings for every group (avatar type, devices, player count, etc.)
 
-## **Configuration Files**
+## 📝 **Configuration Files**
 - Each environment (tag/group) has its own Mantle configuration. It's like an instruction what we should include in our game and settings of this game
 - They're located in `PrismTemplate/MantleConfigs` dir
 
@@ -27,7 +27,7 @@ Group configs:
 - **prod-mantle.yml** - Production environment (Group: 35058813)
 - **feature-mantle.yml** - Dynamically generated for feature branches
 
-## How to Use Mantle
+## 💻 Deployment Commands
 
 ### 1. **Full Deployment with Assets**
 ```bash
@@ -70,11 +70,11 @@ From `#sync-info.luau`, this command:
 - Syncs developer products and gamepasses
 - Generates information modules
 
-## Generated Marketing Information
+## 📝 Generated Marketing Information
 
 Mantle automatically generates modules `Marketing.luau` and `ExperienceInfo.luau`
 
-## Using Marketing Information in Scripts
+## 🖊 Using Marketing Information in Scripts
 
 Example:
 
@@ -94,7 +94,7 @@ end
 TeleportService:Teleport(placeId, Player)
 ```
 
-## Configuration Management
+## 🤵 Configuration Management
 
 ### **Automatic Config Generation**
 For feature branches, Mantle automatically creates feature-mantle.yml based on your dev-mantle.yml template, just replaces groupId and some small things
