@@ -1,5 +1,5 @@
 ## 🔨 Packages Tools
-- We use Pesde to install packages
+- We use Pesde to install and manage packages
 
 ## 🧠 Pesde Explanation
 [Pesde](https://github.com/pesde-pkg/pesde) — Tool which can install packages (Knit/Signal/ProfileService and etc) for Roblox/Lune/Luau
