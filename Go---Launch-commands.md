@@ -1,4 +1,4 @@
-### lunar launch
+### 🚪 lunar launch
 
 Functionality
 
@@ -8,7 +8,7 @@ Brief comment
 
 - This is alternative to manually opening file
 
-### lunar go
+### 💻 lunar go
 
 Functionality
 
