@@ -1,47 +1,28 @@
-# Mantle - Experience Deployment & Management for Roblox
+## Deployment Workflow
+- We're using Mantle to deploy games
 
-## What is Mantle?
+## Mantle Explanation
 
-[Mantle](https://github.com/blake-mealey/mantle) is a deployment and infrastructure management tool for Roblox experiences. It handles publishing places, managing game configurations, syncing developer products/gamepasses, and maintaining different deployment environments (dev/prod/feature)
+[Mantle](https://github.com/blake-mealey/mantle) — deployment and infrastructure management tool for Roblox experiences. It handles publishing places, managing game configurations, syncing developer products/gamepasses. And this for multiple groups
 
-## What Does Mantle Do in This Template?
+## Mantle Functionality
 
 ### 🚀 **Experience Deployment**
 - Publishes Roblox place files (`.rbxlx`) to the cloud
-- Handles environment-specific configurations and settings
+- Handles environment-specific (group-specific) configurations and settings
 
-### 🎯 **Product & Gamepass & Experience Info Management**
-- Syncs developer products and gamepasses from Roblox to your code
-- Generates marketing modules with product IDs for scripting
-- Maintains product/pass information across environments
-- Generates `ExperienceInfo.luau` with place IDs and experience ID
+### 🎯 **Product, Gamepass, Experience Info Management**
+- Publishes products and gamepasses from files
+- Generates module scripts with info about game
 
 ### 🔧 **Configuration Management**
-- Creates and manages Mantle configuration files per environment
-- Manages experience settings (avatar type, devices, player count, etc.)
+- Manages experience settings for every group (avatar type, devices, player count, etc.)
 
-## Why Mantle is Useful
+## **Configuration Files**
+- Each environment (tag/group) has its own Mantle configuration. It's like an instruction what we should include in our game and settings of this game
+- They're located in `PrismTemplate/MantleConfigs` dir
 
-### 🛡️ **Environment Isolation**
-- Separate experiences for development, production, and feature testing
-- Prevents accidental updates to live games during development
-- Safe testing environment for new features
-
-### ⚡ **Automated Workflows**
-- One-command deployment to any environment
-- Automatic syncing of products and passes
-- Streamlined publishing process
-
-### 👥 **Team Collaboration**
-- Consistent deployment process across team members
-- Version-controlled configuration files
-- Clear separation between development and production assets
-
-## How Mantle Works with Your Template
-
-### **Configuration Files**
-Each environment (tag) has its own Mantle configuration:
-
+Group configs:
 - **dev-mantle.yml** - Development environment (Group: 35834292)
 - **prod-mantle.yml** - Production environment (Group: 35058813)
 - **feature-mantle.yml** - Dynamically generated for feature branches
