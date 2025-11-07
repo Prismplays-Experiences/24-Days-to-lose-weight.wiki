@@ -74,7 +74,7 @@ lunar deploy
 
 # Or you can just specify tag. In this scenario, these commands will use provided tag instead of saved one
 lunar create prod
-lunar deploy feature_combar
+lunar deploy feature_combat
 ```
 
 ## What Happens When You Set a Tag
