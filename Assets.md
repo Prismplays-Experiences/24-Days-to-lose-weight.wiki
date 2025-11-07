@@ -1,13 +1,13 @@
 ## Assets Workflow
 - We prefer using Asphalt for deploying into Roblox from files in repository
 
-## What is Asphalt?
+## Asphalt Explanation
 
 [Asphalt](https://github.com/jackTabsCode/asphalt) is an asset management tool for Roblox that handles uploading, syncing, and managing game assets (images, audio, meshes, etc.) across different environments. It automates the tedious process of manually uploading assets to Roblox and keeps them organized.
 
 ## What are Assets in this Template?
 
-**Assets** refer to external files (images, sounds, 3D models) that your Roblox game uses. The template's asset system:
+**Assets** refer to external files (images, sounds, animations) that your Roblox game uses. The template's asset system:
 - Automatically uploads assets to Roblox using Asphalt
 - Generates asset IDs for use in scripts  
 - Syncs assets between development environments
