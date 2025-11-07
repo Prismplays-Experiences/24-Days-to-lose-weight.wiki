@@ -51,9 +51,9 @@ Each environment (tag) has its own Mantle configuration:
 ### 1. **Full Deployment with Assets**
 ```bash
 # Complete build and deployment
-lunar create dev    # Deploy to development
-lunar create prod   # Deploy to production
-lunar create feature_newUI  # Deploy to feature branch
+lunar create --tag dev    # Deploy to development
+lunar create --tag prod   # Deploy to production
+lunar create --tag feature_newUI  # Deploy to feature branch
 ```
 
 This command sequence from `#create.luau`:
@@ -69,8 +69,8 @@ This command sequence from `#create.luau`:
 lunar sync-info
 
 # This command also can take Tag instead of reading saved
-lunar sync-info dev
-lunar sync-info prod
+lunar sync-info --tag dev
+lunar sync-info --tag prod
 
 # Sync without deploying (But this only works if experience was published before)
 lunar sync-info --no-deploy
