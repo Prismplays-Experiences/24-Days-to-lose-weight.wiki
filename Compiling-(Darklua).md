@@ -9,17 +9,17 @@ Take attention, this file can be hid in `.vscode/settings.json`. If so, you can 
 
 ## How to compile code?
 
-### Compile Once
+### 1️⃣ Compile Once
 Compiles code once
 
 `lunar compile -o` or `lunar compile --one-time`
 
-### Live Compile (don't compiles code at the start, compiles only changes)
+### 🔁 `Live Compile (don't compiles code at the start, compiles only changes)
 Live compiling changes + starts Rojo server
 
 `lunar compile -l` or `lunar compile --live`
 
-### Compile Once and then Live Compile
+### 🔂 Compile Once and then Live Compile
 Compiles code once + live compiling changes + starts Rojo server
 
 `lunar compile`
