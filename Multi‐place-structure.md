@@ -5,4 +5,4 @@ This is system which I added to make possible to work with multi-place experienc
 I will implement soon CLI command for this, currently you can just look into `lune/config.toml` and there will be `current_place` line
 
 ## How to switch active place?
-In order to switch between places you need to write `lunar switch <Lobby | MainGame>`
+In order to switch between places you need to write `lunar place <Lobby | MainGame>`
