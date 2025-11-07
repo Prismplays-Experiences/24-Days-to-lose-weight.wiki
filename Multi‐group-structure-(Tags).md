@@ -1,5 +1,12 @@
 ## What are Tags?
 
+### Quick Answer
+**Tag** = group
+`dev` = development group
+`prod` = production group
+
+### More In-Depth Answer
+
 **Tags** in this template are environment identifiers that manage different deployment environments for your Roblox game. They act as a configuration switch that determines which settings, API keys, and deployment targets to use (deployment target = experience, which means that tag determines to which experience load all files)
 
 ## Supported Tag Types
