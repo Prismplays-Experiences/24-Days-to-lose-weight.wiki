@@ -1,3 +1,6 @@
+## Styling Workflow
+- We use StyLua in order to fix problems with style
+
 ## StyLua explanation
 [StyLua](https://github.com/JohnnyMorganz/StyLua) — code formatter for Lua and Luau that automatically formats your code to follow consistent style guidelines
 
